@@ -1,0 +1,47 @@
+{
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_seconds": 35,
+    "output_filename": "triangle_square_hexagon_strength.mp4"
+  },
+  "geometry": {
+    "width_m": 1.0,
+    "height_m": 0.6,
+    "target_material_volume_m3": 0.0006,
+    "cell_count_x": 4,
+    "cell_count_y": 3,
+    "hex_cols": 4,
+    "hex_rows": 2
+  },
+  "material": {
+    "name": "steel",
+    "youngs_modulus_pa": 200000000000.0,
+    "poisson_ratio": 0.3,
+    "density_kg_m3": 7850.0,
+    "failure_stress_pa": 250000000.0
+  },
+  "section": {
+    "type": "circular",
+    "effective_depth_m": 0.01
+  },
+  "loading": {
+    "max_load_n": 50000.0,
+    "load_step_n": 100.0,
+    "direction": [0.0, -1.0]
+  },
+  "failure": {
+    "consider_euler_buckling": true,
+    "effective_length_factor": 1.0,
+    "maximum_displacement_m": 0.15,
+    "max_removed_member_fraction": 0.5
+  },
+  "rendering": {
+    "deformation_scale": 8.0,
+    "show_undeformed_shape": true,
+    "show_stress_legend": true,
+    "show_numeric_metrics": true
+  },
+  "random_seed": 42
+}

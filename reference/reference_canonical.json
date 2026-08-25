@@ -1,0 +1,136 @@
+{
+ "what": "Frozen by src/package_spinoff021.py from the canonical modules, BEFORE the package was copied. reproduce.py checks its own copies against the hashes below and then against these numbers.",
+ "config": {
+  "span_m": 1.0,
+  "depth_m": 0.6,
+  "volume_m3": 0.0006,
+  "cell_count_x": 4,
+  "cell_count_y": 3,
+  "hex_cols_shipped": 4,
+  "hex_cols_fair": 5,
+  "hex_rows": 2,
+  "E_pa": 200000000000.0,
+  "failure_stress_pa": 250000000.0,
+  "load_step_n": 100.0,
+  "direction": [
+   0.0,
+   -1.0
+  ],
+  "failure": {
+   "consider_euler_buckling": true,
+   "effective_length_factor": 1.0,
+   "maximum_displacement_m": 0.15,
+   "max_removed_member_fraction": 0.5
+  }
+ },
+ "cells": {
+  "A": {
+   "triangle": 12049.513194704961,
+   "square": 1298.0222526283032,
+   "hexagon": 1926.269166835008
+  },
+  "B": {
+   "triangle": 20030.884099375977,
+   "square": 1991.740393448949,
+   "hexagon": 1932.574884748137
+  },
+  "C": {
+   "triangle": 12049.513194704961,
+   "square": 1298.0222526283032,
+   "hexagon": 1554.4551629515333
+  },
+  "D": {
+   "triangle": 20030.884099375977,
+   "square": 1991.740393448949,
+   "hexagon": 1635.4230408590192
+  }
+ },
+ "rankings": {
+  "A": {
+   "triangle": 1,
+   "hexagon": 2,
+   "square": 3
+  },
+  "B": {
+   "triangle": 1,
+   "square": 2,
+   "hexagon": 3
+  },
+  "C": {
+   "triangle": 1,
+   "hexagon": 2,
+   "square": 3
+  },
+  "D": {
+   "triangle": 1,
+   "square": 2,
+   "hexagon": 3
+  }
+ },
+ "fairness": [
+  {
+   "name": "triangle",
+   "top_extent": 1.0,
+   "span": 1.0,
+   "support_dy": 0.0,
+   "depth": 0.6,
+   "volume": 0.0006,
+   "resultant": 0.5,
+   "weight_sum": 1.0,
+   "footprint": 0.0,
+   "overhang": [
+    -0.0,
+    0.0
+   ],
+   "n_load_nodes": 1,
+   "n_nodes": 20,
+   "n_members": 43
+  },
+  {
+   "name": "square",
+   "top_extent": 1.0,
+   "span": 1.0,
+   "support_dy": 0.0,
+   "depth": 0.6,
+   "volume": 0.0006,
+   "resultant": 0.5,
+   "weight_sum": 1.0,
+   "footprint": 0.0,
+   "overhang": [
+    -0.0,
+    0.0
+   ],
+   "n_load_nodes": 1,
+   "n_nodes": 20,
+   "n_members": 31
+  },
+  {
+   "name": "hexagon",
+   "top_extent": 0.5714285714285714,
+   "span": 1.0,
+   "support_dy": 1.5383701491068508e-17,
+   "depth": 0.6,
+   "volume": 0.0006,
+   "resultant": 0.5,
+   "weight_sum": 1.0,
+   "footprint": 0.2857142857142857,
+   "overhang": [
+    0.0714,
+    0.0714
+   ],
+   "n_load_nodes": 2,
+   "n_nodes": 34,
+   "n_members": 43
+  }
+ ],
+ "source_sha256": {
+  "fem": "613651d8f2f556a2a283635d46c20ba163b01802ed47e963e411649b36907b1f",
+  "failure": "4dc4699978563971d3f86a5e1456d32ad65cfe0a3629c1532cedbf535101fbae",
+  "geometry": "87604ae6dbec85a4333bef6581e1139f99ac26c461dd5bb53701bc3b04ddb329",
+  "materials": "0401fac363201a0237b2329c6ba5f55cdc5cf190ad20b9030acb34dad5c74730",
+  "simulation": "966d81d92e837de0c165b22f98f915485f0ab4ab05043e812e6d759c62998d8c",
+  "utils": "6be98a3583e51f143939bbe988316e818f6392209ea0f4c0efa75522e6c77f4a",
+  "lattice_fair": "ee0dac4f85848455fa3daf5b06261b7f8379010a60cd010ff60d779969b3fe37"
+ },
+ "config_sha256": "0969a0742a1e68d9eb1b154bb030593aed3dbc8247e1692c75d54ab0b889f843"
+}

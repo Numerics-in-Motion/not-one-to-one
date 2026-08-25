@@ -1,0 +1,94 @@
+{
+ "cells": {
+  "A": {
+   "triangle": 12049.513194704961,
+   "square": 1298.0222526283032,
+   "hexagon": 1926.269166835008
+  },
+  "B": {
+   "triangle": 20030.884099375977,
+   "square": 1991.740393448949,
+   "hexagon": 1932.574884748137
+  },
+  "C": {
+   "triangle": 12049.513194704961,
+   "square": 1298.0222526283032,
+   "hexagon": 1554.4551629515333
+  },
+  "D": {
+   "triangle": 20030.884099375977,
+   "square": 1991.740393448949,
+   "hexagon": 1635.4230408590192
+  }
+ },
+ "rankings": {
+  "A": "TRIANGLE > HEXAGON > SQUARE",
+  "B": "TRIANGLE > SQUARE = HEXAGON",
+  "C": "TRIANGLE > HEXAGON > SQUARE",
+  "D": "TRIANGLE > SQUARE > HEXAGON"
+ },
+ "hexagon_cost_pct": -19.30228704716229,
+ "line_gain_pct": {
+  "triangle": 66.23811913147122,
+  "square": 53.44424099170634,
+  "hexagon": 5.208762519322046
+ },
+ "fairness": [
+  {
+   "name": "triangle",
+   "top_extent": 1.0,
+   "span": 1.0,
+   "support_dy": 0.0,
+   "depth": 0.6,
+   "volume": 0.0006,
+   "resultant": 0.5,
+   "weight_sum": 1.0,
+   "footprint": 0.0,
+   "overhang": [
+    -0.0,
+    0.0
+   ],
+   "n_load_nodes": 1,
+   "n_nodes": 20,
+   "n_members": 43
+  },
+  {
+   "name": "square",
+   "top_extent": 1.0,
+   "span": 1.0,
+   "support_dy": 0.0,
+   "depth": 0.6,
+   "volume": 0.0006,
+   "resultant": 0.5,
+   "weight_sum": 1.0,
+   "footprint": 0.0,
+   "overhang": [
+    -0.0,
+    0.0
+   ],
+   "n_load_nodes": 1,
+   "n_nodes": 20,
+   "n_members": 31
+  },
+  {
+   "name": "hexagon",
+   "top_extent": 0.5714285714285714,
+   "span": 1.0,
+   "support_dy": 1.5383701491068508e-17,
+   "depth": 0.6,
+   "volume": 0.0006,
+   "resultant": 0.5,
+   "weight_sum": 1.0,
+   "footprint": 0.2857142857142857,
+   "overhang": [
+    0.0714,
+    0.0714
+   ],
+   "n_load_nodes": 2,
+   "n_nodes": 34,
+   "n_members": 43
+  }
+ ],
+ "verified": true,
+ "runtime_s": 0.08991456031799316
+}
